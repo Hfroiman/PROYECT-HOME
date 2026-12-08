@@ -1,0 +1,43 @@
+.newhomework-Body {
+    display: flex;
+    flex-direction: column;
+    width: 81%;
+}
+
+.newhomework-date {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    margin: 2rem;
+}
+
+.newhomework-homework {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 2rem;
+}
+
+.newhomework-user {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 2rem;
+    align-items: center;
+}
+
+.newhomework-btenera {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 2rem;
+}
+
+.newhomework-label {
+    margin-right: 3rem;
+}
+
+.newhomework-img{
+    height: 15rem;
+}

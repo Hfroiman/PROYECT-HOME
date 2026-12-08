@@ -1,0 +1,11 @@
+.MemberRecompensa{
+    background-color: rgb(110, 108, 108);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.recompensa-img{
+    width: 7rem;
+}

@@ -1,0 +1,213 @@
+
+/* CONTENEDOR PRINCIPAL */
+.profile-body {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.profile-header {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* FOTO DE PERFIL */
+.pr-header-picture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pr-picture {
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 5px solid #dbeafe;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.15);
+}
+
+/* FORMULARIO */
+.pr-header-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    align-items: center;
+}
+
+/* LABELS */
+.pr-header-info .form-label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* INPUTS */
+.pr-header-info .form-control {
+    width: 100%;
+    height: 45px;
+    padding: 10px 14px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    background: #f8fafc;
+    color: #1e293b;
+    font-size: 14px;
+
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.pr-header-info .form-control:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* INPUT FILE */
+.pr-header-info .input-group {
+    width: 100%;
+}
+
+.pr-header-info input[type="file"] {
+    padding: 8px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* BOTONES */
+.profile-btns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* CANCELAR */
+.profile-cancelar {
+    width: 140px;
+    height: 45px;
+
+    background: transparent;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-cancelar:hover {
+    background: #f1f5f9;
+    border-color: #64748b;
+}
+
+/* CONFIRMAR */
+.profile-confirmar {
+    width: 160px;
+    height: 45px;
+
+    background: #2563eb;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-confirmar:hover {
+    background: #1d4ed8;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .profile-body {
+        width: 94%;
+        padding: 25px;
+    }
+
+    .profile-header {
+        grid-template-columns: 180px 1fr;
+        gap: 25px;
+    }
+
+    .pr-picture {
+        width: 150px;
+        height: 150px;
+    }
+
+    .pr-header-info {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+/* SMARTPHONE */
+@media (max-width: 576px) {
+    .profile-body {
+        width: 94%;
+        padding: 20px 15px;
+        margin: 20px auto;
+        gap: 25px;
+    }
+
+    .profile-header {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .pr-picture {
+        width: 135px;
+        height: 135px;
+    }
+
+    .pr-header-info {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .pr-header-info .form-control {
+        height: 44px;
+    }
+
+    .profile-btns {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .profile-cancelar,
+    .profile-confirmar {
+        width: 100%;
+        height: 46px;
+    }
+}

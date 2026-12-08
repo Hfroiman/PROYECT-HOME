@@ -1,0 +1,142 @@
+/* TABLA DE RANKING */
+.members-ranking {
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    box-sizing: border-box;
+}
+
+/* FILA DE CADA MIEMBRO */
+.member-points {
+    display: grid;
+    grid-template-columns: 45px 55px 120px minmax(80px, 1fr) 75px;
+    align-items: center;
+    gap: 15px;
+
+    min-height: 75px;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.member-points:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    transform: translateY(-2px);
+}
+
+/* POSICIÓN */
+.member-points > div:first-child p {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 50%;
+
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* IMAGEN DE PERFIL */
+.member-points img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #dbeafe;
+}
+
+/* NOMBRE */
+.member-points > div:nth-child(3) p {
+    color: #1e293b;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* BARRA DE PROGRESO */
+.member-points .form-range {
+    width: 100%;
+}
+
+.member-points .form-range-input {
+    width: 100%;
+    height: 7px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* PUNTOS */
+.member-points > div:last-child p {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+    margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .members-ranking-recompensa {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* SMARTPHONE */
+@media (max-width: 576px) {
+    .members-ranking-recompensa {
+        width: 95%;
+        margin: 20px auto;
+        gap: 15px;
+    }
+
+    .members-ranking {
+        padding: 12px;
+    }
+
+    .member-points {
+        grid-template-columns: 30px 40px minmax(65px, 1fr) 65px;
+        gap: 8px;
+        min-height: 65px;
+        padding: 8px;
+    }
+
+    .member-points > div:first-child p {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    .member-points img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .member-points > div:nth-child(3) p {
+        font-size: 13px;
+    }
+
+    /* Ocultar barra en pantallas pequeñas */
+    .member-points .form-range {
+        display: none;
+    }
+
+    .member-points > div:last-child p {
+        font-size: 12px;
+    }
+}
